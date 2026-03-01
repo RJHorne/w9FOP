@@ -1,7 +1,5 @@
 # Workshop 9 - Object Orientated Programming
 
-### Navigate to : 
-
 **Task 1: Create a Student Class**
 
 Create a Python class called `Student` with the following specifications:
